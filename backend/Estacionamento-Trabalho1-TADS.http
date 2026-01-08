@@ -1,0 +1,6 @@
+@Estacionamento_Trabalho1_TADS_HostAddress = http://localhost:5216
+
+GET {{Estacionamento_Trabalho1_TADS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
